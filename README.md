@@ -19,23 +19,22 @@
 
 ## 项目结构
 
-```text
-transparency-home/
-├── index.html        # 主页（橱窗陈列架）
-├── toujian.html      # 概览 Overview
-├── touru.html        # 图鉴 Gallery
-├── toulu.html        # 索引 Index
-├── css/              # 各页样式与全站导航样式
-├── js/               # 交互脚本（陈列生成、导航转场、图带滚动等）
-├── public/           # 静态资源
-│   ├── archive/      # 作品图库（206 件）与作品数据 works.json
-│   ├── artworks/     # 主页陈列作品图
-│   ├── fonts/        # 思源黑体 Medium（子集化）
-│   └── windowshop/   # 橱窗档案画布完整本地镜像（代码 + 188 张素材图）
-├── tools_*.py / .sh  # 数据提取、图片压缩与发布校验脚本
-├── dist/             # 构建产物
-└── README.md         # 项目说明
-```
+B5-SHOPWINDOW/
+├── index.html            # 单页入口（橱窗档案 · Window Archive）：仅作容器，按序加载样式与全部脚本
+├── style.css             # 全站样式（首页橱窗场景、图片平移带、聚类画布、Work 列表、Lightbox、侧边导航等）
+├── app.js                # 全部交互逻辑：01 View 首页橱窗 / 02 Display 图带 + 关键词聚类画布 / 03 Index Work 档案索引
+│                         #   （含聚类分组、拖拽重组、缩放画布、Lightbox 详情、六分类筛选、滚动渐隐等）
+├── data-art.js           # A 艺术档案 · 词条数据（标题、作者、年份、关键词、描述、图片文件名）
+├── data-literature.js    # B 文学意象 · 词条数据
+├── data-social.js        # C 社会素材 · 词条数据（含年代筛选 eras 定义，共 50 条）
+├── data-form.js          # D 形式灵感 · 词条数据
+├── data-taxonomy.js      # 六分类（浏览 / 观演 / 觊望 / 对视 / 窥视 / 空视）→ 各板块词条 id 的映射表
+├── materials/            # C 社会素材图片（50 张；C 板块图片沿用根目录名，无字母后缀）
+├── materials-a/          # A 艺术档案图片（55 张，g01–g57 编号命名）
+├── materials-b/          # B 文学意象图片（33 张，书封 / 海报等）
+├── materials-d/          # D 形式灵感图片（51 张）
+├── Agent.md              # 代码编写规范（开发者与 AI Agent 共同遵守）
+└── README.md             # 项目说明
 
 ## 环境要求
 
